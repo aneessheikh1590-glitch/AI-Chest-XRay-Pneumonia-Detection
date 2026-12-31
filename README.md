@@ -2,6 +2,8 @@
 
 > Educational and research use only. Not a medical device or a diagnosis.
 
+**Live Demo:**  https://ai-chest-xray-pneumonia-detection.streamlit.app/
+
 ## Problem and objectives
 Classify chest X-rays as `NORMAL` or `PNEUMONIA`, evaluate honestly on unseen test data, explain predictions with Grad-CAM and provide a Streamlit app.
 
